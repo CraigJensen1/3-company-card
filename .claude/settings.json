@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Read",
+      "Edit(/.vscode/.cache/lesson/progress.json)"
+    ],
+    "deny": [
+      "Bash",
+      "PowerShell",
+      "WebFetch",
+      "WebSearch",
+      "NotebookEdit",
+      "Edit(**/*.cs)",
+      "Edit(**/*.csx)",
+      "Edit(**/*.csproj)",
+      "Edit(**/*.sln)",
+      "Edit(**/*.props)",
+      "Edit(**/*.targets)",
+      "Edit(**/*.md)",
+      "Edit(**/*.txt)",
+      "Edit(**/*.html)",
+      "Edit(**/*.js)",
+      "Edit(**/*.py)",
+      "Edit(/.gitignore)",
+      "Edit(/.vscode/*.json)",
+      "Edit(/.claude/**)"
+    ]
+  }
+}

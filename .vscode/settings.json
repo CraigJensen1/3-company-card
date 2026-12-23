@@ -1,0 +1,16 @@
+{
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "files.exclude": {
+    "**/.vscode/.cache": true,
+    "**/CLAUDE.md": true,
+    "**/.claude": true,
+    "**/bin": true,
+    "**/obj": true
+  },
+  "search.exclude": {
+    "**/.vscode/.cache": true
+  }
+}
